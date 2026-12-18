@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "type": "image",
+    "src": "media/valley.webp",
+    "title": "The forgotten settlement",
+    "kind": "AI concept art"
+  },
+  {
+    "type": "image",
+    "src": "media/survivor.webp",
+    "title": "Survival encounter",
+    "kind": "AI concept art"
+  },
+  {
+    "type": "image",
+    "src": "media/combat.webp",
+    "title": "Multiplayer encounter",
+    "kind": "AI concept art"
+  },
+  {
+    "type": "image",
+    "src": "media/building.webp",
+    "title": "Building and prop development",
+    "kind": "Development screenshot"
+  },
+  {
+    "type": "image",
+    "src": "media/town.webp",
+    "title": "Settlement development",
+    "kind": "Development screenshot"
+  },
+  {
+    "type": "image",
+    "src": "media/world.webp",
+    "title": "Open-world development",
+    "kind": "Development screenshot"
+  }
+]

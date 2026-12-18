@@ -1,2 +1,3 @@
-# Project Kaal cinematic website
-Upload all files at repository root, including media.json and media folder. Media page previews local files and exports manifest; upload original media files separately to media/. LinkedIn URL needs confirmation. No actual game images supplied.
+Project Kaal — Daylight cinematic edition
+
+Upload all contents to the repository root. AI concept artwork is labeled separately from supplied development screenshots. Media page previews files locally; export manifest and upload originals to media/. LinkedIn URL pending. No confirmed release date or store links.
