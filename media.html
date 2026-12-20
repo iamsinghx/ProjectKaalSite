@@ -1,1 +1,43 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Media | Project Kaal</title><link rel="stylesheet" href="style.css?v=4"></head><body><div class="cursor" aria-hidden="true"></div><header><div class="nav"><a class="brand" href="index.html">PROJECT <b>KAAL</b></a><nav><a href="index.html">Game</a><a href="media.html">Media</a><a href="assets.html">Unity Assets</a><a href="about.html">Developer</a><a href="experience.html">Experience</a><a href="skills.html">Skills</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></nav></div></header><main><div class="eyebrow">Project Kaal / Media</div><h1>Inside the world.</h1><p class="lead">Explore AI-generated visual concepts alongside actual development screenshots. Concept artwork is not captured gameplay.</p><div id="gallery" class="grid"></div><section class="section card"><h2>Media preparation</h2><p>Drop your screenshots or videos here to preview them locally. Export the media manifest, then upload the selected files into the media folder on GitHub along with the exported media.json in the repository root. This does not upload files automatically.</p><label id="drop" class="drop">Drop images or videos here or choose files<input id="files" type="file" accept="image/*,video/*" multiple></label><div id="preview" class="grid"></div><button class="btn" id="export">Export media.json</button><p id="status" role="status"></p></section></main><footer>PROJECT KAAL · Independent development by Anil Nagill · <a href="contact.html">Contact & support</a></footer><script src="site.js?v=4" defer></script></body></html>
+<!doctype html>
+<html lang="en" id="top">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Media gallery | Project Kaal</title>
+<meta name="description" content="Watch the Haven cinematic, compare 4K Unity captures, and browse development screenshots and AI concept artwork.">
+<meta name="theme-color" content="#101310">
+<meta property="og:title" content="Media gallery | Project Kaal">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Watch the Haven cinematic, compare 4K Unity captures, and browse development screenshots and AI concept artwork.">
+<meta property="og:image" content="https://iamsinghx.github.io/ProjectKaalSite/media/haven/ridge-sharp-hd.webp">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=haven1">
+<script src="site.js?v=haven1" defer></script>
+</head>
+<body class="page-media">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="bar wrap"><a href="index.html" class="brand" aria-label="Project Kaal home"><img src="mark.svg" alt="" width="38" height="38">PROJECT <b>KAAL</b></a>
+<nav id="nav" aria-label="Main"><a href="index.html" >Game</a><a href="media.html" aria-current="page">Media</a><a href="assets.html" >Unity assets</a>
+<div class="more"><button class="portfolio " type="button" aria-expanded="false" aria-controls="portfolio">Developer <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+<div id="portfolio"><a href="about.html" >Developer</a><a href="experience.html" >Experience</a><a href="skills.html" >Skills</a><a href="projects.html" >Projects</a></div></div></nav>
+<div class="actions"><a class="btn" href="contact.html">Contact<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><button class="hamburger" aria-expanded="false" aria-label="Toggle menu" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linejoin="round"><path d="M2 7h20M2 16h20"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+</div></header>
+<main id="main">
+<section class="intro"><img class="cover" src="media/haven/ridge-sharp.webp" srcset="media/haven/ridge-sharp.webp 960w, media/haven/ridge-sharp-hd.webp 1920w" sizes="100vw" alt="" fetchpriority="high" width="1920" height="1080">
+<div class="wrap"><div class="kicker">Project Kaal &nbsp; / &nbsp; Media</div><h1>Haven on film<span>.</span></h1><p>A 16-second tour of the settlement, captured in Unity.</p><a class="btn solid" href="media/haven/haven.mp4" data-film><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 3v18l15-9z"/></svg>Watch cinematic</a></div></section><section class="wrap block" id="archive">
+<div class="kicker">Visual archive</div><h2>Gallery<span>.</span></h2>
+<p class="lead">Open a Haven capture to switch between sharp focus and depth of field, or save either version in 4K.</p>
+<div class="filters" aria-label="Filter media"><button data-group="all" aria-pressed="false">All images</button><button data-group="unity" aria-pressed="false">Unity captures</button><button data-group="development" aria-pressed="false">Development</button><button data-group="art" aria-pressed="false">AI concept art</button></div>
+<div class="gallery" id="gallery" aria-live="polite"></div>
+<noscript>Enable JavaScript to browse the gallery. The film is available above.</noscript>
+<details class="preparation"><summary>Media preparation</summary>
+<p>Preview local files and export an updated media.json. Files stay on this device until you publish them separately with the manifest.</p>
+<label id="drop">Drop media or choose files<input id="files" type="file" accept="image/*,video/*" multiple></label><div class="gallery" id="preview"></div>
+<button disabled class="btn" id="export">Export media.json</button><p id="status" role="status"></p></details>
+</section>
+</main>
+<footer><div class="wrap"><div class="footlinks"><a href="index.html" class="brand" aria-label="Project Kaal home"><img src="mark.svg" alt="" width="38" height="38">PROJECT <b>KAAL</b></a><div><a href="index.html" >Game</a><a href="media.html" aria-current="page">Media</a><a href="assets.html" >Unity assets</a><a href="about.html" >Developer</a><a href="experience.html" >Experience</a><a href="skills.html" >Skills</a><a href="projects.html" >Projects</a><a href="contact.html" >Contact</a></div></div>
+<div class="credit">Independent development by <a href="about.html">Anil Nagill</a><a href="#top">Back to top ↑</a></div></div></footer>
+</body>
+</html>

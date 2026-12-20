@@ -1,38 +1,97 @@
 [
   {
+    "type": "video",
+    "src": "media/haven/haven.mp4",
+    "download": "media/haven/haven-4k.mp4",
+    "title": "Haven cinematic",
+    "kind": "Unity environment film",
+    "group": "film",
+    "poster": "media/haven/ridge-sharp-hd.webp"
+  },
+  {
+    "type": "image",
+    "src": "media/haven/threepines-sharp-4k.webp",
+    "preview": "media/haven/threepines-sharp.webp",
+    "depth": "media/haven/threepines-depth-4k.webp",
+    "title": "Three Pines",
+    "alt": "An olive sedan outside the Three Pines pub in Haven.",
+    "kind": "Unity capture",
+    "id": "threepines",
+    "group": "unity"
+  },
+  {
+    "type": "image",
+    "src": "media/haven/ridge-sharp-4k.webp",
+    "preview": "media/haven/ridge-sharp.webp",
+    "depth": "media/haven/ridge-depth-4k.webp",
+    "title": "Haven Ridge",
+    "alt": "Aerial view of farms, apartment blocks and the airstrip.",
+    "kind": "Unity capture",
+    "id": "ridge",
+    "group": "unity"
+  },
+  {
+    "type": "image",
+    "src": "media/haven/convoy-sharp-4k.webp",
+    "preview": "media/haven/convoy-sharp.webp",
+    "depth": "media/haven/convoy-depth-4k.webp",
+    "title": "Airfield",
+    "alt": "A burned-out tank by the hangar on the airfield.",
+    "kind": "Unity capture",
+    "id": "convoy",
+    "group": "unity"
+  },
+  {
+    "type": "image",
+    "src": "media/haven/market-sharp-4k.webp",
+    "preview": "media/haven/market-sharp.webp",
+    "depth": "media/haven/market-depth-4k.webp",
+    "title": "Market Street",
+    "alt": "A crossing on the road to the clock tower in Haven.",
+    "kind": "Unity capture",
+    "id": "market",
+    "group": "unity"
+  },
+  {
     "type": "image",
     "src": "media/valley.webp",
     "title": "The forgotten settlement",
-    "kind": "AI concept art"
+    "kind": "AI concept art",
+    "group": "art"
   },
   {
     "type": "image",
     "src": "media/survivor.webp",
     "title": "Survival encounter",
-    "kind": "AI concept art"
+    "kind": "AI concept art",
+    "group": "art"
   },
   {
     "type": "image",
     "src": "media/combat.webp",
     "title": "Multiplayer encounter",
-    "kind": "AI concept art"
+    "kind": "AI concept art",
+    "group": "art"
   },
   {
     "type": "image",
     "src": "media/building.webp",
     "title": "Building and prop development",
-    "kind": "Development screenshot"
+    "kind": "Development screenshot",
+    "group": "development"
   },
   {
     "type": "image",
     "src": "media/town.webp",
     "title": "Settlement development",
-    "kind": "Development screenshot"
+    "kind": "Development screenshot",
+    "group": "development"
   },
   {
     "type": "image",
     "src": "media/world.webp",
     "title": "Open-world development",
-    "kind": "Development screenshot"
+    "kind": "Development screenshot",
+    "group": "development"
   }
 ]

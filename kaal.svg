@@ -1,0 +1,17 @@
+<svg viewBox="0 0 563 174" xmlns="http://www.w3.org/2000/svg" fill="#f6f2e4">
+<defs>
+<filter id="weather" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+<feTurbulence baseFrequency=".53 .62" type="fractalNoise" numOctaves="3" seed="22" result="a"/>
+<feColorMatrix in="a" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 0 -5.62" result="dots"/>
+<feTurbulence baseFrequency=".035 .12" type="fractalNoise" numOctaves="4" seed="4" result="b"/>
+<feColorMatrix in="b" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5 0 -3.1" result="wear"/>
+<feComposite in="SourceGraphic" in2="dots" operator="out" result="c"/>
+<feComposite in="c" in2="wear" operator="out"/>
+</filter>
+</defs>
+<g filter="url(#weather)" fill-rule="evenodd">
+<path d="M0 2h41v65L87 2h48L76 81l58 91H84l-43-72v72H0z"/>
+<path id="a" d="M132 172 176 2h54l44 170h-44l-7-32h-42l-7 32zm55-64h29l-14-68z"/>
+<use href="#a" x="146"/>
+<path d="M429 2h44v133h90v37H429z"/>
+</g></svg>
